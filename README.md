@@ -10,6 +10,14 @@
 
 </div>
 
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tusharthakryan)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TusharThakryan)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tusharthakryan.1304@gmail.com)
+
+</div>
+
 ---
 
 ## 🧑‍💻 About Me
@@ -31,6 +39,18 @@
 <tr>
 <td width="50%">
 
+### 🧠 NeuroVed-AI
+> AI-powered healthcare platform with medical assistant, 3D brain segmentation & voice AI
+- 🤖 **AI Medical Assistant** powered by Groq LLM
+- 🧠 **Interactive 3D Brain Segmentation** & visualization
+- 🎤 **Voice-enabled AI Doctor** using ElevenLabs
+- ⚡ Flask backend + Next.js frontend + Clerk Auth
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-black?style=flat-square&logo=github)](https://github.com/TusharThakryan/NeuroVed-AI)
+
+</td>
+<td width="50%">
+
 ### 🛒 Smart Trolley System (Auto Cart)
 > IoT-enabled smart trolley with automated billing & theft detection
 - Built with **RFID + Load Sensors + ESP8266**
@@ -38,45 +58,23 @@
 - **QR code-based** payment system
 - Hardware designed in **Fusion 360** with dual-layer validation
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-black?style=flat-square&logo=github)](https://github.com/TusharThakryan)
-
-</td>
-<td width="50%">
-
-### 🩺 AI-Doctor (Disease Diagnosis via Image & Voice)
-> ML-powered early disease detection using image and voice inputs
-- Deep learning models for **image-based diagnosis**
-- **NLP + voice recognition** for hands-free interaction
-- Instant feedback in **text and voice formats**
-- Improves accessibility in healthcare settings
-
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-black?style=flat-square&logo=github)](https://github.com/TusharThakryan)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-black?style=flat-square&logo=github)](https://github.com/TusharThakryan/Smart-Trolley-System-AutoCart-)
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 🎉 CIRKLE SaaS (Event Management Platform)
-> Full-featured event management platform for web & mobile
-- Designed complete **frontend architecture & routing flows**
-- Built responsive **web + mobile prototypes in Figma**
-- Developed **auth, dashboards & API integrations**
-- Focused on performance, scalability & seamless UX
-
-[![Live](https://img.shields.io/badge/Live-Demo-brightgreen?style=flat-square&logo=vercel)](https://github.com/TusharThakryan)
-
-</td>
-<td width="50%">
-
 ### 🤖 More Coming Soon...
-> Always building something new at the intersection of hardware & software
-- IoT + Web integrations
-- AI-powered embedded systems
+> Always building something new at the intersection of AI & real-world systems
+- LLM-powered applications
+- AI-driven embedded systems
 - Real-world problem solvers
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=flat-square&logo=github)](https://github.com/TusharThakryan)
 
+</td>
+<td width="50%">
 </td>
 </tr>
 </table>
